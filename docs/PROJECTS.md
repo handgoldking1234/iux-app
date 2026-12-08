@@ -25,7 +25,7 @@
 | 세이프샷 | [kps](https://github.com/handgoldking1234/kps) | kps.iux.kr | 정적 시안(모바일 12화면 + 관리자) | 한전KPS AI 아이디어 공모전 출품 |
 | 비즈이음 | [bizeum](https://github.com/handgoldking1234/bizeum) | bizeum.iux.kr | 단일 HTML 클릭 시안 | 2026 국가시범도시 AI 공모전 출품 |
 | 남도 손주 | [sonju](https://github.com/handgoldking1234/sonju) | sonju.iux.kr | 단일 HTML(`public/`) | 전남대 지역사회 아이디어 경진대회 출품 |
-| 맞수 | [iux-app/matsu](https://github.com/handgoldking1234/iux-app/tree/main/matsu) | matsu.iux.kr | 단일 HTML + Supabase(iux-cloud `ms_*`) | 1:1 스포츠 상대 매칭, 로그인 없이 둘러보기. 옛 matsu.kr(Netlify·Expo)은 원본 코드 없음 |
+| 맞수 | [iux-app/matsu](https://github.com/handgoldking1234/iux-app/tree/main/matsu) | app.iux.kr/matsu (matsu.iux.kr 연결 예정) | 단일 HTML + Supabase(iux-cloud `ms_*`) | 1:1 스포츠 상대 매칭, 로그인 없이 둘러보기. 옛 matsu.kr(Netlify·Expo)은 원본 코드 없음 |
 | 매일공모 | [daily](https://github.com/handgoldking1234/daily) | gongmo.iux.kr | Python 수집 + 정적 페이지(`public/`) | 공모전 매일 알림 |
 | 네아니요 | [neaniyo](https://github.com/handgoldking1234/neaniyo) | neaniyo.iux.kr | 단일 HTML | 연예·이슈 투표, 임베드 카드 |
 | 바로오피스 | [office](https://github.com/handgoldking1234/office) | office.iux.kr | 단일 HTML + PWA | 브라우저 안에서만 파일 처리 |
