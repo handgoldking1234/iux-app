@@ -19,11 +19,11 @@
 ## 파일
 ```
 index.html     사이트 전체 (APPS 목록 포함)
-vercel.json    캐시 헤더
+vercel.json    캐시 헤더, matsu.iux.kr → /matsu 재작성
 robots.txt, sitemap.xml
 docs/PROJECTS.md  전체 프로젝트 목록
 board/index.html  진행 현황 보드 (app.iux.kr/board/, 검색 제외)
-matsu/           맞수 앱 (matsu.iux.kr로 따로 배포, matsu/README.md 참고)
+matsu/           맞수 앱 (app.iux.kr/matsu/로 같이 배포, matsu.iux.kr은 vercel.json host 재작성 — matsu/README.md 참고)
 ```
 
 ## 코드 지도 (index.html)
