@@ -23,6 +23,7 @@ vercel.json    캐시 헤더
 robots.txt, sitemap.xml
 docs/PROJECTS.md  전체 프로젝트 목록
 board/index.html  진행 현황 보드 (app.iux.kr/board/, 검색 제외)
+matsu/           맞수 앱 (matsu.iux.kr로 따로 배포, matsu/README.md 참고)
 ```
 
 ## 코드 지도 (index.html)
