@@ -11,7 +11,7 @@
 | IUX.STUDIO / IUX Cloud | [iux-studio](https://github.com/handgoldking1234/iux-studio) | studio.iux.kr | 정적 + Supabase(iux-cloud) | 공용 백엔드. `iux-art-app` 브랜치 미병합 |
 | IUX ART | [iux-art](https://github.com/handgoldking1234/iux-art) | art.iux.kr | main 정적 / `nextjs` 브랜치 실서비스 | 작가 사이트 /eunseo /dalhae /opal |
 | 내일 (naeilo) | [todo](https://github.com/handgoldking1234/todo) | naeilo.iux.kr | 단일 HTML | 아이·보호자 할 일 앱 |
-| 나어때? | [meet](https://github.com/handgoldking1234/meet) | meet.iux.kr | 단일 HTML 시안 | 단체미팅 쌍방 매칭 앱 |
+| 나어때? | [meet](https://github.com/handgoldking1234/meet) | meet.iux.kr | HTML + JS, Supabase iux-cloud(meet_), 카카오 로그인 | 단체미팅 쌍방 매칭 앱 (실제 동작, PASS 인증은 미연동) |
 | 바로웹툰 | [iux-webtoon](https://github.com/handgoldking1234/iux-webtoon) | toon.iux.kr | main 단일 HTML / `dev` Next.js | |
 | 시놉 | [iux-synop](https://github.com/handgoldking1234/iux-synop) | synop.iux.kr | 단일 HTML | 정본. `synop`은 예전 사본 |
 | 교정왕 | [iux-ediking](https://github.com/handgoldking1234/iux-ediking) | ediking.iux.kr | 퍼블리싱 시안 | |
