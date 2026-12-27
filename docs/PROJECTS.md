@@ -27,6 +27,7 @@
 | 남도 손주 | [sonju](https://github.com/handgoldking1234/sonju) | sonju.iux.kr | 단일 HTML(`public/`) | 전남대 지역사회 아이디어 경진대회 출품 |
 | 맞수 | [iux-app/matsu](https://github.com/handgoldking1234/iux-app/tree/main/matsu) | app.iux.kr/matsu (matsu.iux.kr 연결 예정) | 단일 HTML + Supabase(iux-cloud `ms_*`) | 1:1 스포츠 상대 매칭, 로그인 없이 둘러보기. 옛 matsu.kr(Netlify·Expo)은 원본 코드 없음 |
 | 매일공모 | [daily](https://github.com/handgoldking1234/daily) | gongmo.iux.kr | Python 수집 + 정적 페이지(`public/`) | 공모전 매일 알림 |
+| festa | [festa](https://github.com/handgoldking1234/festa) | festa.iux.kr | Python 수집(GitHub Actions) + 정적 페이지(`public/`) + Supabase(iux-cloud `fs_*`) | 전국 축제·행사 정보와 입찰·모집 공고(/notice), 리뷰는 로그인 후 작성 |
 | 네아니요 | [neaniyo](https://github.com/handgoldking1234/neaniyo) | neaniyo.iux.kr | 단일 HTML | 연예·이슈 투표, 임베드 카드 |
 | 바로오피스 | [office](https://github.com/handgoldking1234/office) | office.iux.kr | 단일 HTML + PWA | 브라우저 안에서만 파일 처리 |
 | 장표 스튜디오 | [ppt](https://github.com/handgoldking1234/ppt) | ppt.iux.kr | 단일 HTML | AI는 Claude 아티팩트 안에서만 동작 |
